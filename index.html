@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>4Ludo</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div id="game">
+
+    <!-- TABULEIRO -->
+    <div id="boardContainer">
+
+      <!-- imagem do tabuleiro -->
+      <img src="assets/board/board.png" id="boardImage">
+
+      <!-- GRID INVISÍVEL -->
+      <div id="gridLayer"></div>
+
+      <!-- PEÇAS -->
+      <div id="piecesLayer"></div>
+
+    </div>
+
+    <!-- UI -->
+    <div id="ui">
+
+      <button id="rollDice">
+        Rolar Dado
+      </button>
+
+      <div id="cheatDice">
+
+    <button class="cheat-btn">1</button>
+    <button class="cheat-btn">2</button>
+    <button class="cheat-btn">3</button>
+    <button class="cheat-btn">4</button>
+    <button class="cheat-btn">5</button>
+    <button class="cheat-btn">6</button>
+
+</div>
+
+      <h2 id="diceResult">
+        🎲 -
+      </h2>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
